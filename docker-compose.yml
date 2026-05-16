@@ -1,0 +1,45 @@
+services:
+  testlink:
+    image: imtnd/testlink
+    platform: linux/amd64
+    container_name: testlink
+    ports:
+      - '8080:80'
+    depends_on:
+      - mysql
+    restart: unless-stopped
+    environment:
+      - TL_TESTLINK_FIRST_RUN=1
+
+  # mysql:
+  #   image: mysql:5.7
+  #   platform: linux/amd64
+  #   container_name: testlink-mysql
+  #   environment:
+  #     MYSQL_ROOT_PASSWORD: rootpass
+  #     MYSQL_DATABASE: testlink
+  #     MYSQL_USER: testlink
+  #     MYSQL_PASSWORD: testlinkpass
+  #   ports:
+  #     - '3306:3306'
+  #   volumes:
+  #     - mysql_data:/var/lib/mysql
+  #   restart: unless-stopped
+  mariadb:
+    image: mariadb:10.3
+    platform: linux/amd64
+    container_name: testlink-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: testlink
+      MYSQL_USER: testlink
+      MYSQL_PASSWORD: testlinkpass
+    command: --character-set-server=utf8 --collation-server=utf8_general_ci
+    ports:
+      - '3306:3306'
+    volumes:
+      - mysql_data:/var/lib/mysql
+    restart: unless-stopped
+
+volumes:
+  mysql_data:
