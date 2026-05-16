@@ -1,0 +1,99 @@
+2026-05-17 00:08:10,895 [INFO] ========================================
+2026-05-17 00:08:10,895 [INFO] Backup process started
+2026-05-17 00:08:10,895 [INFO] Database: testlink
+2026-05-17 00:08:10,895 [INFO] Host: 127.0.0.1:3306
+2026-05-17 00:08:10,895 [INFO] Backup path: backups/testlink_backup_20260517_000810
+2026-05-17 00:08:10,895 [INFO] ========================================
+2026-05-17 00:08:10,896 [INFO] Attempting backup_user creation
+2026-05-17 00:08:11,399 [ERROR] backup_user creation failed
+2026-05-17 00:08:11,400 [ERROR] mysql: [Warning] Using a password on the command line interface can be insecure.
+ERROR 1227 (42000) at line 2: Access denied; you need (at least one of) the CREATE USER privilege(s) for this operation
+
+2026-05-17 00:08:11,400 [INFO] Starting FULL database backup
+2026-05-17 00:08:11,590 [INFO] FULL backup completed successfully
+2026-05-17 00:08:11,590 [INFO] Backup file: backups/testlink_backup_20260517_000810/full/testlink_FULL_20260517_000810.bak.sql.gz
+2026-05-17 00:08:11,590 [INFO] Exporting table: tl_assignment_status
+2026-05-17 00:08:11,608 [INFO] Completed table export: tl_assignment_status
+2026-05-17 00:08:11,608 [INFO] Exporting table: tl_assignment_types
+2026-05-17 00:08:11,624 [INFO] Completed table export: tl_assignment_types
+2026-05-17 00:08:11,624 [INFO] Exporting table: tl_attachments
+2026-05-17 00:08:11,640 [INFO] Completed table export: tl_attachments
+2026-05-17 00:08:11,640 [INFO] Exporting table: tl_builds
+2026-05-17 00:08:11,655 [INFO] Completed table export: tl_builds
+2026-05-17 00:08:11,655 [INFO] Exporting table: tl_custom_fields
+2026-05-17 00:08:11,671 [INFO] Completed table export: tl_custom_fields
+2026-05-17 00:08:11,671 [INFO] Exporting table: tl_db_version
+2026-05-17 00:08:11,687 [INFO] Completed table export: tl_db_version
+2026-05-17 00:08:11,687 [INFO] Exporting table: tl_events
+2026-05-17 00:08:11,703 [INFO] Completed table export: tl_events
+2026-05-17 00:08:11,703 [INFO] Exporting table: tl_execution_bugs
+2026-05-17 00:08:11,717 [INFO] Completed table export: tl_execution_bugs
+2026-05-17 00:08:11,717 [INFO] Exporting table: tl_execution_tcsteps
+2026-05-17 00:08:11,731 [INFO] Completed table export: tl_execution_tcsteps
+2026-05-17 00:08:11,731 [INFO] Exporting table: tl_executions
+2026-05-17 00:08:11,747 [INFO] Completed table export: tl_executions
+2026-05-17 00:08:11,747 [INFO] Exporting table: tl_inventory
+2026-05-17 00:08:11,762 [INFO] Completed table export: tl_inventory
+2026-05-17 00:08:11,762 [INFO] Exporting table: tl_issuetrackers
+2026-05-17 00:08:11,779 [INFO] Completed table export: tl_issuetrackers
+2026-05-17 00:08:11,780 [INFO] Exporting table: tl_keywords
+2026-05-17 00:08:11,796 [INFO] Completed table export: tl_keywords
+2026-05-17 00:08:11,796 [INFO] Exporting table: tl_milestones
+2026-05-17 00:08:11,811 [INFO] Completed table export: tl_milestones
+2026-05-17 00:08:11,811 [INFO] Exporting table: tl_platforms
+2026-05-17 00:08:11,827 [INFO] Completed table export: tl_platforms
+2026-05-17 00:08:11,827 [INFO] Exporting table: tl_req_coverage
+2026-05-17 00:08:11,842 [INFO] Completed table export: tl_req_coverage
+2026-05-17 00:08:11,842 [INFO] Exporting table: tl_req_relations
+2026-05-17 00:08:11,858 [INFO] Completed table export: tl_req_relations
+2026-05-17 00:08:11,858 [INFO] Exporting table: tl_req_specs
+2026-05-17 00:08:11,873 [INFO] Completed table export: tl_req_specs
+2026-05-17 00:08:11,874 [INFO] Exporting table: tl_requirements
+2026-05-17 00:08:11,889 [INFO] Completed table export: tl_requirements
+2026-05-17 00:08:11,889 [INFO] Exporting table: tl_rights
+2026-05-17 00:08:11,905 [INFO] Completed table export: tl_rights
+2026-05-17 00:08:11,905 [INFO] Exporting table: tl_risk_assignments
+2026-05-17 00:08:11,920 [INFO] Completed table export: tl_risk_assignments
+2026-05-17 00:08:11,920 [INFO] Exporting table: tl_roles
+2026-05-17 00:08:11,935 [INFO] Completed table export: tl_roles
+2026-05-17 00:08:11,935 [INFO] Exporting table: tl_tcsteps
+2026-05-17 00:08:11,949 [INFO] Completed table export: tl_tcsteps
+2026-05-17 00:08:11,950 [INFO] Exporting table: tl_tcversions
+2026-05-17 00:08:11,964 [INFO] Completed table export: tl_tcversions
+2026-05-17 00:08:11,964 [INFO] Exporting table: tl_testcase_keywords
+2026-05-17 00:08:11,980 [INFO] Completed table export: tl_testcase_keywords
+2026-05-17 00:08:11,980 [INFO] Exporting table: tl_testcase_relations
+2026-05-17 00:08:11,996 [INFO] Completed table export: tl_testcase_relations
+2026-05-17 00:08:11,996 [INFO] Exporting table: tl_testplan_platforms
+2026-05-17 00:08:12,013 [INFO] Completed table export: tl_testplan_platforms
+2026-05-17 00:08:12,013 [INFO] Exporting table: tl_testplan_tcversions
+2026-05-17 00:08:12,030 [INFO] Completed table export: tl_testplan_tcversions
+2026-05-17 00:08:12,030 [INFO] Exporting table: tl_testplans
+2026-05-17 00:08:12,046 [INFO] Completed table export: tl_testplans
+2026-05-17 00:08:12,046 [INFO] Exporting table: tl_testproject_issuetracker
+2026-05-17 00:08:12,062 [INFO] Completed table export: tl_testproject_issuetracker
+2026-05-17 00:08:12,062 [INFO] Exporting table: tl_testproject_reqmgrsystem
+2026-05-17 00:08:12,077 [INFO] Completed table export: tl_testproject_reqmgrsystem
+2026-05-17 00:08:12,077 [INFO] Exporting table: tl_testprojects
+2026-05-17 00:08:12,092 [INFO] Completed table export: tl_testprojects
+2026-05-17 00:08:12,092 [INFO] Exporting table: tl_testsuites
+2026-05-17 00:08:12,107 [INFO] Completed table export: tl_testsuites
+2026-05-17 00:08:12,107 [INFO] Exporting table: tl_transactions
+2026-05-17 00:08:12,123 [INFO] Completed table export: tl_transactions
+2026-05-17 00:08:12,123 [INFO] Exporting table: tl_user_assignments
+2026-05-17 00:08:12,139 [INFO] Completed table export: tl_user_assignments
+2026-05-17 00:08:12,139 [INFO] Exporting table: tl_user_group
+2026-05-17 00:08:12,154 [INFO] Completed table export: tl_user_group
+2026-05-17 00:08:12,154 [INFO] Exporting table: tl_user_testplan_roles
+2026-05-17 00:08:12,170 [INFO] Completed table export: tl_user_testplan_roles
+2026-05-17 00:08:12,170 [INFO] Exporting table: tl_user_testproject_roles
+2026-05-17 00:08:12,186 [INFO] Completed table export: tl_user_testproject_roles
+2026-05-17 00:08:12,186 [INFO] Exporting table: tl_users
+2026-05-17 00:08:12,201 [INFO] Completed table export: tl_users
+2026-05-17 00:08:12,201 [INFO] Running backup validation
+2026-05-17 00:08:12,201 [INFO] Backup size: 0.01 MB
+2026-05-17 00:08:12,201 [INFO] ========================================
+2026-05-17 00:08:12,201 [INFO] Backup completed successfully
+2026-05-17 00:08:12,201 [INFO] Backup location: backups/testlink_backup_20260517_000810
+2026-05-17 00:08:12,201 [INFO] Logs: backups/testlink_backup_20260517_000810/logs/backup.log
+2026-05-17 00:08:12,201 [INFO] ========================================
