@@ -443,12 +443,25 @@ Planned enhancements:
 
 ---
 
-# Running the Framework
+# Setup
 
-Install dependencies:
+Create and activate a virtual environment:
 
 ```bash
-pip install -r requirements.txt
+python3 -m venv venv
+source venv/bin/activate
+```
+
+Install Python dependencies:
+
+```bash
+pip3 install -r requirements.txt
+```
+
+Install the MySQL client:
+
+```bash
+brew install mysql-client
 ```
 
 Run migration:
