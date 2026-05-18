@@ -119,10 +119,37 @@ class BrowserStackClient:
             f"{endpoint}"
         )
 
-        response = self.session.post(
-            url,
-            files=files,
-            data=data
+        logger.info(f"POST {url}")
+
+        content_type = self.session.headers.pop(
+            "Content-Type",
+            None
+        )
+
+        try:
+
+            response = self.session.post(
+                url,
+                files=files,
+                data=data or None
+            )
+
+        finally:
+
+            if content_type is not None:
+
+                self.session.headers[
+                    "Content-Type"
+                ] = content_type
+
+        logger.info(
+            f"Status: "
+            f"{response.status_code}"
+        )
+
+        logger.info(
+            f"Response: "
+            f"{response.text}"
         )
 
         self._validate(response)
